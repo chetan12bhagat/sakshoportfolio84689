@@ -3,42 +3,40 @@ import { motion } from 'framer-motion';
 import { FaBriefcase, FaCalendarAlt, FaMapMarkerAlt, FaBrain } from 'react-icons/fa';
 import { 
     SiReact, 
-    SiRedux, 
-    SiPostman, 
-    SiFigma, 
+    SiDotnet, 
+    SiArduino, 
+    SiRaspberrypi,
     SiOpenai
 } from 'react-icons/si';
-import tradexaLogo from '../../images/tradexa-logo.png';
+import { FaMicrochip, FaCode } from 'react-icons/fa';
 
 const Experience = () => {
     const experiences = [
         {
-            title: "React Native Developer Intern (AI Focused)",
-            company: "Tradexa Private Limited",
-            logo: tradexaLogo,
-            period: "6 Months",
-            location: "Remote / Nagpur",
-            description: "Pioneered the integration of AI-driven features within React Native applications. Focused on enhancing user interaction through intelligent automated responses and data-driven insights.",
+            title: "Software Development Intern (.NET)",
+            company: "Infinity Technology",
+            period: "Oct 2025 - Jan 2026",
+            location: "Nagpur, India",
+            description: "Developed web applications using C# and ASP.NET following MVC architecture with SQL database integration for CRUD operations. Leveraged AI coding assistants (GitHub Copilot, ChatGPT) to accelerate debugging and write boilerplate code.",
             skills: [
-                { name: "React Native", icon: SiReact, color: "#61DAFB" },
-                { name: "AI Integration", icon: SiOpenai, color: "#412991" },
-                { name: "API Development", icon: SiPostman, color: "#FF6C37" }
+                { name: ".NET", icon: SiDotnet, color: "#512BD4" },
+                { name: "C#", icon: SiDotnet, color: "#239120" },
+                { name: "AI Tools", icon: SiOpenai, color: "#412991" }
             ],
-            icon: FaBrain
+            icon: FaCode
         },
         {
-            title: "React Native Developer Intern",
-            company: "Techoxy Private Limited",
-            period: "6 Months",
-            location: "Remote",
-            description: "Developed and maintained cross-platform mobile applications using React Native. Collaborated with the backend team to integrate RESTful APIs and optimized app performance for high-traffic scenarios.",
+            title: "Embedded and IoT Intern",
+            company: "VS Informatics Pvt. Ltd",
+            period: "Jun - Aug 2025",
+            location: "Nagpur, India",
+            description: "Built IoT prototypes using Arduino, ESP8266, and Raspberry Pi with DHT11 and IR sensors. Used Claude and ChatGPT prompt engineering to rapidly prototype MQTT-based data pipeline logic and generate optimized embedded C code.",
             skills: [
-                { name: "React Native", icon: SiReact, color: "#61DAFB" },
-                { name: "Redux", icon: SiRedux, color: "#764ABC" },
-                { name: "REST APIs", icon: SiPostman, color: "#FF6C37" },
-                { name: "UI/UX", icon: SiFigma, color: "#F24E1E" }
+                { name: "Arduino", icon: SiArduino, color: "#00979D" },
+                { name: "Raspberry Pi", icon: SiRaspberrypi, color: "#C51A4A" },
+                { name: "IoT", icon: FaMicrochip, color: "#FFB000" }
             ],
-            icon: FaBriefcase
+            icon: FaMicrochip
         }
     ];
 

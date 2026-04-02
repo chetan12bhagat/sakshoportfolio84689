@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope } from 'react-icons/fa';
-import profileImg from '../../images/profile.jpeg';
+import profileImg from '../../images/ProfileSakshi.jpeg';
 import { playHapticClick } from '../../utils/haptics';
 
 const Sidebar = ({ activeSection, onNavigate }) => {
@@ -25,9 +25,9 @@ const Sidebar = ({ activeSection, onNavigate }) => {
             title: 'CONTACT',
             items: [
                 { id: 'contact', label: 'Get in Touch' },
-                { id: 'github', label: 'GitHub', isExternal: true, url: 'https://github.com/chetan12bhagat' },
-                { id: 'linkedin', label: 'LinkedIn', isExternal: true, url: 'https://www.linkedin.com/in/chetansb22/' },
-                { id: 'instagram', label: 'Instagram', isExternal: true, url: 'https://www.instagram.com/ch_etan012/' },
+                { id: 'github', label: 'GitHub', isExternal: true, url: 'https://github.com/sakshi846898' },
+                { id: 'linkedin', label: 'LinkedIn', isExternal: true, url: 'https://linkedin.com/in/sakshi-thakre-a6a691261' },
+                { id: 'instagram', label: 'Instagram', isExternal: true, url: 'https://www.instagram.com/sakshi846898/' },
                 { id: 'experience', label: 'Experience' },
             ]
         }
@@ -49,16 +49,16 @@ const Sidebar = ({ activeSection, onNavigate }) => {
                 <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-100 shadow-sm">
                     <img 
                         src={profileImg} 
-                        alt="Chetan Bhagat" 
+                        alt="Sakshi Thakare" 
                         className="w-full h-full object-cover"
                     />
                 </div>
                 <div className="flex flex-col">
                     <span className="text-[13px] font-bold tracking-tight text-slate-900">
-                        Chetan Bhagat
+                        Sakshi Thakare
                     </span>
                     <span className="text-[10px] text-slate-400 font-medium tracking-tight uppercase">
-                        Full Stack Developer
+                        Software Developer
                     </span>
                 </div>
             </div>
@@ -101,7 +101,7 @@ const Sidebar = ({ activeSection, onNavigate }) => {
 
             <div className="mt-auto pt-8 border-t border-slate-50">
                 <p className="text-[10px] text-slate-400 font-mono tracking-tight">
-                    © 2025 CHETAN BHAGAT
+                    © 2025 SAKSHI THAKARE
                 </p>
             </div>
         </aside>

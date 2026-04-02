@@ -2,7 +2,7 @@ import React from 'react'
 import { FaGithub, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 import { FiCopy } from "react-icons/fi";
 
-const EMAIL = "chetansb2004@gmail.com";
+const EMAIL = "thakaresakshi519@gmail.com";
 
 const Contact = () => {
     return (
@@ -57,7 +57,7 @@ const Contact = () => {
 
                 <div className="flex items-center gap-4">
                     <a
-                        href="https://github.com/chetan12bhagat"
+                        href="https://github.com/sakshi846898"
                         target="_blank"
                         rel="noreferrer"
                         className="w-10 h-10 rounded-full border border-slate-300
@@ -69,7 +69,7 @@ const Contact = () => {
                     </a>
 
                     <a
-                        href="https://linkedin.com/in/chetan12bhagat"
+                        href="https://linkedin.com/in/sakshi-thakre-a6a691261"
                         target="_blank"
                         rel="noreferrer"
                         className="w-10 h-10 rounded-full border border-slate-300
@@ -81,7 +81,7 @@ const Contact = () => {
                     </a>
 
                     <a
-                        href="https://instagram.com/chetan12bhagat"
+                        href="https://instagram.com/sakshi846898"
                         target="_blank"
                         rel="noreferrer"
                         className="w-10 h-10 rounded-full border border-slate-300

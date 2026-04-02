@@ -4,22 +4,20 @@ import {
     SiReact, 
     SiNodedotjs, 
     SiMongodb, 
-    SiPostgresql, 
+    SiDotnet,
     SiFirebase, 
-    SiAmazondynamodb,
     SiPostman
 } from 'react-icons/si'
 import { FaAws } from 'react-icons/fa'
 const Hero = () => {
     const skills = [
         { name: 'React', icon: SiReact, color: '#61DAFB', url: 'https://react.dev' },
-        { name: 'React Native', icon: SiReact, color: '#61DAFB', url: 'https://reactnative.dev' },
         { name: 'Node.js', icon: SiNodedotjs, color: '#339933', url: 'https://nodejs.org' },
+        { name: '.NET', icon: SiDotnet, color: '#512BD4', url: 'https://dotnet.microsoft.com/' },
         { name: 'MongoDB', icon: SiMongodb, color: '#47A248', url: 'https://www.mongodb.com/docs/' },
-        { name: 'PostgreSQL', icon: SiPostgresql, color: '#4169E1', url: 'https://www.postgresql.org/docs/' },
         { name: 'REST APIs', icon: SiPostman, color: '#FF6C37', url: 'https://learning.postman.com/' },
         { name: 'Firebase', icon: SiFirebase, color: '#FFCA28', url: 'https://firebase.google.com/docs' },
-        { name: 'DynamoDB/AWS', icon: SiAmazondynamodb, color: '#4053D6', url: 'https://docs.aws.amazon.com/dynamodb/' }
+        { name: 'Arduino/IoT', icon: FaAws, color: '#00979D', url: 'https://www.arduino.cc/' }
     ];
 
     return (
@@ -36,7 +34,7 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.2 }}
                         className="text-2xl font-medium mb-2 text-slate-900"
                     >
-                        Chetan Bhagat
+                        Sakshi Thakare
                     </motion.h1>
                     
                     <motion.div 
@@ -46,10 +44,10 @@ const Hero = () => {
                         className="flex flex-col mb-8"
                     >
                         <h2 className="text-4xl md:text-6xl font-bold text-slate-900 tracking-tight">
-                            Full Stack Developer
+                            Software Developer
                         </h2>
                         <h2 className="text-4xl md:text-6xl font-bold text-slate-400 tracking-tight">
-                            Cross-Platform App Developer
+                            & IoT Enthusiast
                         </h2>
                     </motion.div>
                     
@@ -59,9 +57,9 @@ const Hero = () => {
                         transition={{ duration: 0.8, delay: 0.5 }}
                         className="text-lg text-slate-600 mb-10 leading-relaxed max-w-2xl"
                     >
-                        I build end-to-end digital products — from polished mobile apps to scalable web systems. 
-                        Whether it's a React frontend, a Node.js API, or a Flutter app, 
-                        I care about clean architecture and experiences that feel alive.
+                        I build end-to-end digital products — from polished web applications to embedded IoT prototypes. 
+                        Whether it's a .NET backend, a React frontend, or an Arduino-based system, 
+                        I care about clean architecture and innovative solutions.
                     </motion.p>
 
                     <motion.div 
@@ -91,7 +89,7 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.9 }}
                         className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-500"
                     >
-                        <span>Follow my process and updates on <a href="https://github.com/chetan12bhagat" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline underline-offset-4 hover:text-slate-600 transition-colors font-medium">GitHub</a> and <a href="https://www.threads.net/@ch_etan012" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline underline-offset-4 hover:text-slate-600 transition-colors font-medium">Threads</a></span>
+                        <span>Follow my process and updates on <a href="https://github.com/sakshi846898" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline underline-offset-4 hover:text-slate-600 transition-colors font-medium">GitHub</a> and <a href="https://linkedin.com/in/sakshi-thakre-a6a691261" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline underline-offset-4 hover:text-slate-600 transition-colors font-medium">LinkedIn</a></span>
                     </motion.div>
                 </motion.div>
             </div>

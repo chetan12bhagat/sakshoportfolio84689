@@ -23,7 +23,7 @@ const MobileNav = ({ activeSection, onNavigate }) => {
     return (
         <div className="lg:hidden">
             <div className="fixed top-0 left-0 right-0 h-16 bg-white/80 backdrop-blur-md z-[100] px-6 flex items-center justify-between border-b border-slate-100">
-                <span className="text-sm font-bold tracking-tighter text-black">CB.</span>
+                <span className="text-sm font-bold tracking-tighter text-black">ST.</span>
                 <button 
                     onClick={() => {
                         playHapticClick();

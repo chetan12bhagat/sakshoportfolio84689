@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaDownload, FaExpand } from 'react-icons/fa';
-import cvImage from '../../images/chetanResume.jpg';
+import cvImage from '../../images/SakshiResume.jpg';
 
 const CV = () => {
     const [isZoomed, setIsZoomed] = useState(false);
@@ -22,7 +22,7 @@ const CV = () => {
                         >
                             <img
                                 src={cvImage}
-                                alt="Chetan Bhagat CV"
+                                alt="Sakshi Thakare CV"
                                 className="w-full h-auto"
                             />
                             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
@@ -44,14 +44,14 @@ const CV = () => {
                     <div className="flex-1 space-y-6">
                         <h3 className="text-2xl font-bold text-slate-900">Professional Summary</h3>
                         <p className="text-slate-600 text-lg leading-relaxed">
-                            A highly motivated Software Engineer with a focus on Frontend and Mobile App Development. 
-                            Passionate about building clean, efficient, and user-centric applications using React, React Native, and modern web technologies.
+                            Software Development Intern with a focus on .NET and IoT. 
+                            Passionate about building robust, efficient, and user-centric applications 
+                            using C#, React, and modern embedded technologies.
                         </p>
                         
                         <div className="pt-4">
                             <a
-                                href="/Chetan_Bhagat_CV.pdf"
-                                download="Chetan_Bhagat_CV.pdf"
+                                href="#"
                                 className="inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-full font-bold hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 active:translate-y-0"
                             >
                                 <FaDownload />
@@ -62,11 +62,11 @@ const CV = () => {
                         <div className="grid grid-cols-2 gap-6 mt-8">
                             <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
                                 <h4 className="font-bold text-slate-900 mb-1">Experience</h4>
-                                <p className="text-slate-500 text-sm">Focused on MERN & React Native</p>
+                                <p className="text-slate-500 text-sm">Focused on .NET & IoT</p>
                             </div>
                             <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
                                 <h4 className="font-bold text-slate-900 mb-1">Education</h4>
-                                <p className="text-slate-500 text-sm">B.Tech in IT (2023-2026)</p>
+                                <p className="text-slate-500 text-sm">B.Tech in E&TC (2022-2026)</p>
                             </div>
                         </div>
                     </div>
@@ -93,7 +93,7 @@ const CV = () => {
                         >
                             <img
                                 src={cvImage}
-                                alt="Chetan Bhagat CV Full"
+                                alt="Sakshi Thakare CV Full"
                                 className="max-w-full max-h-full object-contain rounded-lg shadow-2xl shadow-white/10"
                             />
                             

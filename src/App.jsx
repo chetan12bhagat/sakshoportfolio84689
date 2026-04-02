@@ -77,7 +77,7 @@ function App() {
       </div>
 
       <footer className="py-12 border-t border-slate-100 text-center text-slate-500 text-sm font-mono lg:ml-64">
-        <p>Designed & Built by <span className="text-slate-900 font-bold">Chetan Bhagat</span></p>
+        <p>Designed & Built by <span className="text-slate-900 font-bold">Sakshi Thakare</span></p>
         <div className="mt-4 flex justify-center gap-6">
           <p>© 2025 All Rights Reserved</p>
         </div>
